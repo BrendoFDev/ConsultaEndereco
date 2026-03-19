@@ -1,0 +1,37 @@
+.vs/
+
+# Build
+bin/
+obj/
+
+# Usuário e IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Pacotes NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# Logs e cache
+*.log
+*.cache
+*.tmp
+**/Logs/
+
+# Sistema operacional
+Thumbs.db
+ehthumbs.db
+.DS_Store
+
+# Configurações locais
+*.local.json
+secrets.json
+
+# Docker
+*.pid
+*.seed
+.env
+

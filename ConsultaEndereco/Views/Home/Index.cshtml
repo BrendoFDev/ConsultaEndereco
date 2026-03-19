@@ -1,0 +1,15 @@
+﻿@{
+    ViewData["Title"] = "Consulta endereço";
+}
+<gmpx-api-loader key="<SUA CHAVE DE API>" solution-channel="GMP_GE_mapsandplacesautocomplete_v2">
+</gmpx-api-loader>
+<gmp-map zoom="13" center="40.749933,-73.98633" map-id="DEMO_MAP_ID" class="map_box">
+    <div slot="control-block-start-inline-start" class="place-picker-container d-flex flex-row justify-content-center align-content-center">
+        <gmpx-place-picker placeholder="Digite o endereço"></gmpx-place-picker>
+        <div class="search_box"><span id="location">Latitude: x, Longitude: y</span></div>
+    </div>
+    <gmp-advanced-marker></gmp-advanced-marker>
+</gmp-map>
+
+
+
